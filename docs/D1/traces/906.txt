@@ -1,0 +1,132 @@
+mixture route_mae=0 trust=0.5,0.1,0.1,0.1,0.1,0.1,
+rival samples=20 seconds=0.250566
+rollout candidate=0 mean=139.761 min=134.375 forecast=154 min1=25 sum1=450 robust2=138.145 mean3=148.985 profile=3 prior=3.531 remaining=115.761
+rollout candidate=1 mean=145.573 min=142.02 forecast=151 min1=25 sum1=450 robust2=144.507 mean3=153.353 profile=6 prior=3.594 remaining=121.573
+rollout candidate=2 mean=142.093 min=140.17 forecast=149 min1=25 sum1=450 robust2=141.516 mean3=149.787 profile=1 prior=3.608 remaining=118.093
+rollout candidate=3 mean=139.947 min=135.24 forecast=148 min1=25 sum1=450 robust2=138.535 mean3=148.741 profile=1 prior=3.594 remaining=115.947
+rollout candidate=4 mean=139.226 min=137.96 forecast=148 min1=25 sum1=450 robust2=138.846 mean3=147.243 profile=0 prior=3.567 remaining=115.226
+rollout candidate=5 mean=139.458 min=135.252 forecast=148 min1=25 sum1=450 robust2=138.197 mean3=146.253 profile=1 prior=3.345 remaining=115.458
+wanchor depth=7 projected2=151
+wchain round=0 starts=5 from=154/160 got=156/162@75,155/160@86,153/159@98,153/158@75,154/158@76,156/163@75,155/161@87,152/159@75,153/161@75,152/160@13,155/162@79,155/160@78,154/158@52,152/159@24,151/157@76,156/159@99,156/163@75,154/160@81,153/159@80,154/162@79,
+wchain round=1 starts=5 from=156/163 got=156/163@0,156/166@69,156/163@50,157/167@17,156/162@50,156/170@23,156/163@0,156/167@76,156/163@75,155/170@76,156/163@0,156/163@0,156/163@50,156/163@12,155/163@50,156/166@62,156/163@0,156/165@75,158/162@47,157/168@98,
+wchain total from=154 to=158 iter=72453520 accepted=25657166 stock=0 stock_trials=0 stock_wins=0 rescued=4 relay=1 trips=238909989 failed=0 ops attempts/accepted/best 14981925/5787058/59 6246886/3319340/198 2498219/969761/8 6239978/3147121/20 3746071/277113/1 1872935/201788/4 3747860/182869/3 6242028/2281839/26 3747015/3475347/9 4997473/2162881/6 4992213/721670/7 7086467/600399/44 30985/20463/1 3747191/2471087/0 2276274/38430/9 0/0/0
+wtrial phase=1 id=0 profile=-1 op=-1 samples=0/25/158/162,1/25/146/151,2/25/157/162,4/25/147/155,5/25/153/162,
+wtrial phase=1 id=1 profile=-1 op=-1 samples=0/25/157/168,1/25/149/153,2/25/157/164,4/25/153/160,5/25/154/158,
+wtrial phase=1 id=2 profile=-1 op=-1 samples=0/25/157/167,1/25/152/159,2/25/157/163,4/25/153/161,5/25/156/160,
+wtrial phase=1 id=3 profile=-1 op=-1 samples=0/25/156/170,1/25/147/150,2/25/155/159,4/25/150/154,5/25/154/159,
+wrace phase=1 chosen=2 blocks=5
+wtrial phase=2 id=2 profile=-1 op=-1 samples=0/25/157/167,1/25/147/153,2/25/158/164,5/25/153/160,6/25/156/162,3/25/155/164,4/25/153/159,5/25/152/161,6/25/156/159,3/25/156/164,
+wtrial phase=2 id=0 profile=-1 op=-1 samples=0/25/158/163,1/25/148/153,2/25/157/162,5/25/153/160,6/25/153/158,3/25/146/153,4/25/149/153,5/25/153/157,6/25/154/162,3/25/148/154,
+wrace phase=2 chosen=2 blocks=10
+window day=0 today=24 servings=25 tc2_before=0 projected=157 projected3=167 forecast1=25 winner=2 roots=40 expanded=0 blocks=15 partial=0 pruned=0 iter=0 accepted=0 meetings=0 repairs=0 imports=0 elapsed=40.9601
+mixture route_mae=0.339775 trust=0.44849,0.154086,0.10571,0.116433,0.0838321,0.0914482,
+rival samples=20 seconds=0.251732
+wcarry tc2=99 tc3=104 kept=0 of=6
+rollout candidate=3 mean=147.891 min=144.003 forecast=155 min1=25 sum1=600 robust2=146.725 mean3=155.325 profile=6 prior=3.146 remaining=99.8912
+rollout candidate=2 mean=148.613 min=140.913 forecast=155 min1=25 sum1=600 robust2=146.303 mean3=159.326 profile=3 prior=3.121 remaining=100.613
+wanchor depth=6 projected2=155
+wchain round=0 starts=6 from=158/166 got=157/164@50,158/167@25,158/162@65,157/163@83,157/165@75,154/164@54,157/163@43,158/166@0,157/162@50,157/166@78,157/164@75,152/160@26,157/166@65,158/166@0,158/163@19,158/165@66,157/164@50,155/162@83,157/161@75,158/167@75,
+wchain round=1 starts=5 from=158/167 got=158/167@0,159/165@79,158/166@25,158/168@88,158/163@54,158/169@50,158/167@0,159/166@78,159/166@96,159/168@77,158/167@0,158/170@91,158/165@0,158/167@75,158/163@93,158/167@0,158/168@75,158/169@90,158/165@50,159/164@92,
+wchain total from=158 to=159 iter=74384528 accepted=27322535 stock=0 stock_trials=0 stock_wins=0 rescued=6 relay=1 trips=237884511 failed=0 ops attempts/accepted/best 15380435/6629398/97 6412943/3443404/176 2566211/982443/14 6409866/3224515/21 3843868/284653/3 1920174/209980/1 3846756/198327/1 6405676/2382623/29 3844539/3564368/4 5127862/2231388/8 5127467/762702/10 7242617/826030/54 32018/20296/0 3850753/2509883/3 2373343/52525/16 0/0/0
+wtrial phase=1 id=0 profile=-1 op=-1 samples=0/25/159/168,1/25/151/156,2/25/158/165,4/25/155/160,5/25/157/163,
+wtrial phase=1 id=1 profile=-1 op=-1 samples=0/25/159/166,1/25/150/157,2/25/157/164,4/25/153/159,5/25/157/166,
+wtrial phase=1 id=2 profile=-1 op=-1 samples=0/25/159/166,1/25/152/158,2/25/159/165,4/25/157/163,5/25/158/164,
+wtrial phase=1 id=3 profile=-1 op=-1 samples=0/25/159/165,1/25/143/150,2/25/154/161,4/25/149/154,5/25/157/163,
+wrace phase=1 chosen=2 blocks=5
+wtrial phase=2 id=2 profile=-1 op=-1 samples=0/25/159/166,1/25/151/158,2/25/159/165,5/25/156/163,6/25/156/163,3/25/157/167,4/25/157/164,5/25/156/163,6/25/156/161,3/25/158/170,
+wtrial phase=2 id=0 profile=-1 op=-1 samples=0/25/159/168,1/25/151/157,2/25/158/163,5/25/157/165,6/25/154/159,3/25/158/165,4/25/156/159,5/25/158/165,6/25/155/162,3/25/158/166,
+wrace phase=2 chosen=2 blocks=10
+window day=1 today=24 servings=24 tc2_before=24 projected=159 projected3=166 forecast1=25 winner=2 roots=36 expanded=0 blocks=15 partial=0 pruned=0 iter=0 accepted=0 meetings=0 repairs=0 imports=0 elapsed=40.9493
+mixture route_mae=0.057041 trust=0.491911,0.096909,0.104184,0.127706,0.092937,0.0863536,
+rival samples=20 seconds=0.251159
+wcarry tc2=122 tc3=127 kept=0 of=5
+rollout candidate=0 mean=149.306 min=146.847 forecast=156 min1=25 sum1=450 robust2=148.568 mean3=159.184 profile=5 prior=3.533 remaining=79.3058
+rollout candidate=1 mean=148.475 min=146.37 forecast=156 min1=25 sum1=450 robust2=147.844 mean3=156.462 profile=2 prior=3.533 remaining=78.475
+rollout candidate=2 mean=150.072 min=146.312 forecast=156 min1=25 sum1=450 robust2=148.944 mean3=158.166 profile=3 prior=3.512 remaining=80.0717
+rollout candidate=3 mean=150.351 min=147.42 forecast=155 min1=25 sum1=450 robust2=149.472 mean3=159.571 profile=0 prior=3.512 remaining=80.3508
+rollout candidate=4 mean=151.278 min=148.203 forecast=155 min1=25 sum1=450 robust2=150.355 mean3=158.915 profile=3 prior=3.519 remaining=81.2775
+rollout candidate=5 mean=151.318 min=147.22 forecast=154 min1=25 sum1=450 robust2=150.089 mean3=160.282 profile=0 prior=3.512 remaining=81.3183
+wanchor depth=5 projected2=155
+wchain round=0 starts=6 from=156/168 got=159/165@50,159/168@76,158/166@74,157/164@71,157/163@75,157/166@75,159/163@89,159/166@90,161/167@75,158/164@15,156/161@16,157/163@75,159/165@81,158/167@19,158/165@97,159/168@75,157/163@76,157/165@56,158/164@77,158/166@50,
+wchain round=1 starts=5 from=161/167 got=161/168@50,159/169@50,160/169@81,159/167@75,160/166@65,161/167@0,159/168@0,159/172@74,159/166@0,159/167@80,161/167@0,159/171@73,160/166@75,159/174@94,160/166@72,161/167@0,159/168@0,160/171@82,159/166@0,159/168@80,
+wchain total from=156 to=161 iter=78548368 accepted=28601785 stock=0 stock_trials=0 stock_wins=0 rescued=2 relay=1 trips=246957700 failed=0 ops attempts/accepted/best 16244128/6679324/85 6769415/3794526/176 2704563/1035385/10 6776376/3371849/14 4060755/317513/5 2028517/219389/4 4063070/233233/4 6765232/2521834/27 4060854/3706143/6 5413851/2381779/9 5414304/796629/13 7659897/737861/51 33787/20279/0 4061193/2731973/5 2492426/54068/12 0/0/0
+wtrial phase=1 id=0 profile=-1 op=-1 samples=0/25/161/168,1/25/152/159,2/25/159/167,4/25/153/162,5/25/157/165,
+wtrial phase=1 id=1 profile=-1 op=-1 samples=0/25/161/167,1/25/153/161,2/25/160/167,4/25/156/162,5/25/155/162,
+wtrial phase=1 id=2 profile=-1 op=-1 samples=0/25/160/172,1/25/155/162,2/25/159/168,4/25/160/169,5/25/159/167,
+wtrial phase=1 id=3 profile=-1 op=-1 samples=0/25/160/169,1/25/155/164,2/25/161/166,4/25/160/167,5/25/160/167,
+wrace phase=1 chosen=3 blocks=5
+wtrial phase=2 id=3 profile=-1 op=-1 samples=0/25/160/169,1/25/155/163,2/25/161/168,5/25/159/163,6/25/159/167,3/25/160/164,4/25/159/166,5/25/159/164,6/25/157/162,3/25/159/165,
+wtrial phase=2 id=0 profile=-1 op=-1 samples=0/25/161/168,1/25/155/162,2/25/158/168,5/25/155/163,6/25/156/164,3/25/152/159,4/25/158/162,5/25/157/164,6/25/156/167,3/25/157/165,
+wrace phase=2 chosen=3 blocks=10
+window day=2 today=22 servings=24 tc2_before=48 projected=160 projected3=169 forecast1=25 winner=3 roots=38 expanded=0 blocks=15 partial=0 pruned=0 iter=0 accepted=0 meetings=0 repairs=0 imports=0 elapsed=40.9489
+mixture route_mae=0.141593 trust=0.477297,0.0954673,0.142215,0.124855,0.0757395,0.0844261,
+rival samples=20 seconds=0.250815
+wcarry tc2=143 tc3=152 kept=0 of=4
+rollout candidate=0 mean=154.326 min=150.088 forecast=158 min1=25 sum1=450 robust2=153.054 mean3=162.898 profile=3 prior=3.318 remaining=61.3258
+rollout candidate=1 mean=153.611 min=151.718 forecast=157 min1=25 sum1=450 robust2=153.043 mean3=163.2 profile=6 prior=3.313 remaining=60.6108
+rollout candidate=2 mean=153.586 min=150.18 forecast=157 min1=25 sum1=450 robust2=152.564 mean3=162.677 profile=0 prior=3.274 remaining=60.5858
+rollout candidate=3 mean=153.766 min=151.38 forecast=157 min1=25 sum1=450 robust2=153.05 mean3=161.153 profile=3 prior=3.301 remaining=60.7658
+rollout candidate=4 mean=155.296 min=153.265 forecast=157 min1=25 sum1=450 robust2=154.687 mean3=162.654 profile=0 prior=3.283 remaining=62.2958
+rollout candidate=5 mean=153.17 min=150.93 forecast=157 min1=25 sum1=450 robust2=152.498 mean3=159.872 profile=3 prior=3.336 remaining=60.17
+wanchor depth=4 projected2=157
+wchain round=0 starts=6 from=158/166 got=162/169@85,160/168@50,159/166@63,160/165@85,161/169@65,160/167@83,158/163@75,160/167@47,158/165@68,160/167@76,161/167@95,159/167@60,160/167@96,160/166@92,159/166@45,160/166@47,160/167@67,158/165@34,160/168@86,159/165@16,
+wchain round=1 starts=5 from=162/169 got=162/169@0,161/170@75,161/168@80,160/168@0,160/168@0,162/170@73,161/169@0,161/168@23,161/168@84,160/172@41,162/169@0,161/169@0,161/167@0,160/168@0,160/168@0,162/171@80,161/169@0,161/168@9,160/168@0,160/171@95,
+wchain total from=158 to=162 iter=83156576 accepted=30732225 stock=0 stock_trials=0 stock_wins=0 rescued=0 relay=1 trips=252521104 failed=0 ops attempts/accepted/best 17201244/7306369/44 7161535/4036825/134 2867190/1114213/4 7168512/3674194/11 4296351/327368/3 2152448/240084/1 4303360/261344/3 7168251/2668103/12 4301963/3890808/1 5723770/2529865/6 5731838/886960/2 8095903/817119/40 35947/22445/0 4297894/2903582/7 2650370/52946/10 0/0/0
+wtrial phase=1 id=0 profile=-1 op=-1 samples=0/25/162/171,1/25/157/163,2/25/162/169,4/25/162/169,5/25/159/163,
+wtrial phase=1 id=1 profile=-1 op=-1 samples=0/25/162/170,1/25/157/162,2/25/162/171,4/25/161/166,5/25/159/165,
+wtrial phase=1 id=2 profile=-1 op=-1 samples=0/25/162/169,1/25/157/163,2/25/161/169,4/25/161/168,5/25/159/166,
+wtrial phase=1 id=3 profile=-1 op=-1 samples=0/25/161/170,1/25/157/163,2/25/160/168,4/25/160/167,5/25/159/167,
+wrace phase=1 chosen=0 blocks=5
+wtrial phase=2 id=0 profile=-1 op=-1 samples=0/25/162/171,1/25/157/162,2/25/162/169,5/25/158/163,6/25/159/165,3/25/162/169,4/25/162/167,5/25/160/166,6/25/158/166,3/25/162/169,
+wtrial phase=2 id=1 profile=-1 op=-1 samples=0/25/162/170,1/25/157/161,2/25/162/170,5/25/159/165,6/25/158/164,3/25/162/170,4/25/162/168,5/25/158/163,6/25/157/166,3/25/162/167,
+wrace phase=2 chosen=0 blocks=10
+window day=3 today=23 servings=23 tc2_before=70 projected=162 projected3=171 forecast1=25 winner=0 roots=35 expanded=0 blocks=15 partial=0 pruned=0 iter=0 accepted=0 meetings=0 repairs=0 imports=0 elapsed=40.9509
+mixture route_mae=0.0620384 trust=0.562291,0.0615597,0.110463,0.0819496,0.0868858,0.0968507,
+rival samples=20 seconds=0.250739
+wcarry tc2=135 tc3=141 kept=0 of=3
+rollout candidate=0 mean=156.843 min=155.913 forecast=158 min1=25 sum1=450 robust2=156.564 mean3=165.82 profile=6 prior=2.784 remaining=42.8433
+rollout candidate=1 mean=155.89 min=153.14 forecast=158 min1=25 sum1=450 robust2=155.065 mean3=163.689 profile=5 prior=2.324 remaining=40.89
+rollout candidate=2 mean=155.577 min=151.373 forecast=158 min1=25 sum1=450 robust2=154.315 mean3=163.353 profile=4 prior=2.303 remaining=40.5767
+rollout candidate=3 mean=155.444 min=153 forecast=157 min1=25 sum1=450 robust2=154.711 mean3=165.498 profile=0 prior=2.266 remaining=40.4442
+rollout candidate=4 mean=155.561 min=152.4 forecast=157 min1=25 sum1=450 robust2=154.613 mean3=163.755 profile=0 prior=2.315 remaining=40.5608
+rollout candidate=5 mean=155.668 min=153.035 forecast=157 min1=25 sum1=450 robust2=154.878 mean3=164.962 profile=7 prior=2.206 remaining=40.6675
+wanchor depth=3 projected2=158
+wchain round=0 starts=6 from=158/166 got=160/167@55,160/167@25,160/167@53,158/166@87,160/169@25,160/168@86,159/163@17,160/167@20,160/170@67,158/166@19,160/167@75,160/167@65,160/167@77,160/168@62,161/166@99,158/167@98,160/167@41,159/166@21,161/168@97,160/167@55,
+wchain round=1 starts=5 from=161/168 got=161/168@0,161/170@36,160/170@0,160/170@70,160/168@0,161/170@71,161/168@67,160/170@0,160/169@0,160/171@45,161/168@0,161/170@47,160/170@0,160/170@75,160/168@0,161/170@71,161/169@83,160/170@0,160/169@0,160/171@92,
+wchain total from=158 to=161 iter=89976160 accepted=33291097 stock=0 stock_trials=0 stock_wins=0 rescued=1 relay=1 trips=267860120 failed=0 ops attempts/accepted/best 18615837/7290125/54 7751458/4487467/135 3100270/1237281/9 7756598/3934927/11 4651747/386293/8 2322647/291006/3 4649337/339301/5 7745761/3033644/8 4654893/4211285/2 6203485/2948905/4 6206270/1128178/4 8708864/638402/31 39221/21810/0 4651375/3287248/3 2918397/55225/13 0/0/0
+wtrial phase=1 id=0 profile=-1 op=-1 samples=0/25/161/170,1/25/159/165,2/25/161/169,4/25/161/167,5/25/161/168,
+wtrial phase=1 id=1 profile=-1 op=-1 samples=0/25/161/170,1/25/158/165,2/25/161/169,4/25/161/168,5/25/161/169,
+wtrial phase=1 id=2 profile=-1 op=-1 samples=0/25/161/170,1/25/158/164,2/25/161/169,4/25/161/166,5/25/161/169,
+wtrial phase=1 id=3 profile=-1 op=-1 samples=0/25/161/170,1/25/158/164,2/25/161/168,4/25/161/168,5/25/161/168,
+wrace phase=1 chosen=1 blocks=5
+wtrial phase=2 id=1 profile=-1 op=-1 samples=0/25/161/170,1/25/158/165,2/25/161/170,5/25/161/168,6/25/161/169,3/25/161/168,4/25/161/167,5/25/161/168,6/25/161/169,3/25/161/168,
+wtrial phase=2 id=0 profile=-1 op=-1 samples=0/25/161/170,1/25/157/165,2/25/161/169,5/25/161/168,6/25/161/170,3/25/161/169,4/25/161/169,5/25/161/169,6/25/161/169,3/25/161/168,
+wrace phase=2 chosen=0 blocks=10
+window day=4 today=21 servings=23 tc2_before=93 projected=161 projected3=170 forecast1=25 winner=0 roots=36 expanded=0 blocks=15 partial=0 pruned=0 iter=0 accepted=0 meetings=0 repairs=0 imports=0 elapsed=40.9527
+mixture route_mae=0.0372771 trust=0.583108,0.0388774,0.10806,0.0883543,0.0849957,0.0966046,
+rival samples=20 seconds=0.250736
+wcarry tc2=152 tc3=159 kept=0 of=2
+rollout candidate=0 mean=160.594 min=159.833 forecast=161 min1=25 sum1=450 robust2=160.366 mean3=167.283 profile=5 prior=1.782 remaining=24.5942
+rollout candidate=1 mean=159.9 min=159.818 forecast=160 min1=25 sum1=450 robust2=159.875 mean3=168.128 profile=3 prior=1.995 remaining=24.9
+rollout candidate=2 mean=160.801 min=160.585 forecast=160 min1=25 sum1=450 robust2=160.736 mean3=167.493 profile=7 prior=1.789 remaining=24.8008
+rollout candidate=3 mean=160.317 min=160 forecast=160 min1=25 sum1=450 robust2=160.222 mean3=166.9 profile=0 prior=1.757 remaining=24.3167
+rollout candidate=4 mean=160.317 min=159.95 forecast=160 min1=25 sum1=450 robust2=160.207 mean3=166.988 profile=0 prior=1.701 remaining=24.3167
+rollout candidate=5 mean=160.323 min=160 forecast=160 min1=25 sum1=450 robust2=160.226 mean3=167.194 profile=7 prior=1.773 remaining=24.3225
+wanchor depth=2 projected2=160
+wchain round=0 starts=6 from=161/167 got=161/169@69,161/169@15,161/169@11,161/169@9,160/168@11,161/169@64,161/169@86,161/169@19,160/169@0,161/169@25,160/169@18,161/169@53,161/169@74,161/169@11,161/169@65,161/169@12,161/169@37,161/169@11,161/169@69,161/169@36,
+wchain round=1 starts=5 from=161/169 got=161/169@0,161/169@0,161/169@0,161/169@0,161/169@0,161/169@0,161/169@0,161/169@0,161/169@0,161/169@0,161/169@0,161/169@0,161/169@0,161/169@0,161/169@0,161/169@0,161/169@0,161/169@0,161/169@0,161/169@0,
+wchain total from=161 to=161 iter=102310592 accepted=41810078 stock=0 stock_trials=0 stock_wins=0 rescued=1 relay=1 trips=282155161 failed=0 ops attempts/accepted/best 21156032/9678303/18 8816976/5318851/44 3524368/1605241/1 8820014/4785433/7 5290791/437863/2 2645626/369539/0 5288208/454546/4 8815926/4265493/4 5289132/5009479/4 7047159/3364060/0 7051382/1201024/2 9878769/1476187/19 43984/20964/0 5292070/3707615/2 3350155/115480/6 0/0/0
+wtrial phase=1 id=0 profile=-1 op=-1 samples=0/25/161/169,1/25/160/168,2/25/161/170,4/25/161/167,5/25/161/169,
+wtrial phase=1 id=1 profile=-1 op=-1 samples=0/25/161/169,1/25/160/168,2/25/161/170,4/25/161/167,5/25/161/169,
+wtrial phase=1 id=2 profile=-1 op=-1 samples=0/25/161/169,1/25/160/168,2/25/161/169,4/25/161/167,5/25/161/168,
+wtrial phase=1 id=3 profile=-1 op=-1 samples=0/25/161/169,1/25/160/168,2/25/161/170,4/25/161/168,5/25/161/169,
+wrace phase=1 chosen=3 blocks=5
+wtrial phase=2 id=3 profile=-1 op=-1 samples=0/25/161/169,1/25/160/168,2/25/161/170,5/25/161/169,6/25/161/168,3/25/161/168,4/25/161/168,5/25/161/169,6/25/161/166,3/25/161/168,
+wtrial phase=2 id=0 profile=-1 op=-1 samples=0/25/161/169,1/25/160/168,2/25/161/169,5/25/161/168,6/25/161/168,3/25/161/168,4/25/161/169,5/25/161/169,6/25/161/166,3/25/161/168,
+wrace phase=2 chosen=3 blocks=10
+window day=5 today=22 servings=22 tc2_before=114 projected=161 projected3=169 forecast1=25 winner=3 roots=25 expanded=0 blocks=15 partial=0 pruned=0 iter=0 accepted=0 meetings=0 repairs=0 imports=0 elapsed=40.9539
+wcarry tc2=156 tc3=161 kept=0 of=1
+wchain round=0 starts=10 from=160/166 got=161/166@14,161/166@4,161/166@3,161/166@9,161/166@20,161/166@0,161/166@8,161/166@9,161/166@4,161/166@1,161/166@3,161/166@2,161/166@33,161/166@1,161/166@2,161/166@3,161/166@5,161/166@1,161/166@10,161/166@7,
+wchain round=1 starts=5 from=161/166 got=161/166@0,161/166@0,161/166@0,161/166@0,161/166@0,161/166@0,161/166@0,161/166@0,161/166@0,161/166@0,161/166@0,161/166@0,161/166@0,161/166@0,161/166@0,161/166@0,161/166@0,161/166@0,161/166@0,161/166@0,
+wchain total from=160 to=161 iter=225216768 accepted=67722350 stock=0 stock_trials=0 stock_wins=0 rescued=0 relay=1 trips=382290321 failed=0 ops attempts/accepted/best 46566196/5798012/10 19408407/12383216/2 7763609/3731280/0 19398042/10589656/0 11646232/901240/1 5825029/638481/0 11649900/1609154/0 19404261/0/0 11643677/10978840/1 15527177/7335794/1 15534926/2326097/0 21588770/3079877/6 97186/0/0 11647523/8240358/0 7515833/110345/2 0/0/0
+window day=6 today=25 servings=25 tc2_before=136 projected=161 projected3=166 forecast1=25 winner=0 roots=48 expanded=540 blocks=0 partial=0 pruned=0 iter=0 accepted=0 meetings=0 repairs=0 imports=0 elapsed=59.0016

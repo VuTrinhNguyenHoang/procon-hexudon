@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ORBIT · Phát lại Final Nhật Bản</title>
+<style>/*STYLE*/</style>
+</head>
+<body>
+<header><div class="brand"><svg viewBox="0 0 48 48" width="40" height="40"><circle cx="24" cy="24" r="23" fill="#cb3928"/><path d="M8 23H40Q38 34 29 36H19Q10 34 8 23M19 39H29M16 20C22 16 13 14 19 10M24 20C30 16 21 14 27 10M32 20C38 16 29 14 35 10" stroke="white" fill="none" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M11 27H37" stroke="white" stroke-width="2"/></svg>ORBIT</div>
+<div class="subtitle">HEXUDON <span>/</span> Final Nhật Bản</div>
+<nav id="mode" class="switch"><button id="replayMode" class="on">Trận đấu</button><button id="labMode">Thuật toán</button></nav>
+<div id="seeds" class="switch"><button data-seed="901">Seed 901</button><button data-seed="906">Seed 906</button></div>
+<button id="help" title="Hướng dẫn" aria-label="Hướng dẫn">?</button>
+<button id="full" title="Toàn màn hình" aria-label="Toàn màn hình"><svg viewBox="0 0 24 24"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m6 0h5v-5"/></svg></button></header>
+<main id="replay">
+<div class="rail left">
+<section class="score"><div class="title">Điểm tích lũy <small id="stamp"></small></div>
+<table><thead><tr><th>Đội</th><th>TC1</th><th>TC2</th><th>TC3</th></tr></thead><tbody id="score"></tbody></table>
+<div id="gap"></div></section>
+<section class="trend"><div class="title">TC2 từng ngày <small>Cuối ngày</small></div>
+<div id="bars"></div><div id="story"></div></section>
+</div>
+<div class="middle">
+<section class="board">
+<div class="tools"><strong id="mapTitle"></strong><div id="layers"></div>
+<button id="minus" title="Thu nhỏ" aria-label="Thu nhỏ">−</button><button id="reset" title="Về giữa">100%</button><button id="plus" title="Phóng to" aria-label="Phóng to">+</button></div>
+<div id="stage"><canvas id="map" aria-label="Bản đồ lục giác 32 nhân 32"></canvas><div id="tip" hidden></div></div>
+<div class="legend"><span><i class="shop"></i>Quán</span><span><i class="pump"></i>Tiếp tế</span><span><i class="road"></i>Đường</span><span><i class="busy"></i>Bận <b id="busy"></b></span><span><i class="jam"></i>Tắc <b id="jam"></b></span><span>▲ Núi</span><span style="color:#68a4df">≈ Ao</span></div>
+</section>
+<section class="player">
+<div id="days"></div>
+<div class="controls"><button id="prev" title="Lùi một tick (←)" aria-label="Lùi một tick"><svg viewBox="0 0 24 24"><path d="M6 5v14M18 5 9 12l9 7z"/></svg></button>
+<button id="play" aria-label="Phát hoặc tạm dừng"></button>
+<button id="next" title="Tiến một tick (→)" aria-label="Tiến một tick"><svg viewBox="0 0 24 24"><path d="M18 5v14M6 5l9 7-9 7z"/></svg></button>
+<div class="seek"><div id="marks"></div><input id="tick" type="range" min="0" aria-label="Tick trong ngày"></div>
+<output id="clock"></output>
+<select id="speed" aria-label="Tốc độ phát"><option value="1">0.5×</option><option value="2" selected>1×</option><option value="4">2×</option><option value="8">4×</option><option value="16">8×</option></select></div>
+</section></div>
+<div class="rail right">
+<section class="fleet"><div class="title">Đội xe <small>Vị trí &amp; xăng</small></div>
+<div class="switch" id="teams"><button data-team="0">ORBIT</button><button data-team="1">Horizon</button></div>
+<div id="fleet"></div></section>
+<section class="inspect"><div class="switch" id="tabs"><button data-tab="0">Nhãn</button><button data-tab="1">Sự kiện</button></div>
+<div id="labels"></div><div id="events" hidden></div></section>
+</div>
+</main>
+<article id="lab" hidden>
+<div id="labHeader"><div><strong>Multi-Anchor</strong> <small id="topic"></small></div><div id="labDays" class="switch"></div></div>
+<nav id="chapters"></nav>
+<div id="lesson"><section id="scene"></section><section id="explain"></section></div>
+<div id="labFooter"><button id="backStep">← Trước</button><button id="autoSteps">▶ Tự chạy</button><div id="dots"></div><button id="nextStep">Tiếp →</button></div>
+</article>
+<dialog id="guide"><form method="dialog"><button aria-label="Đóng">×</button></form><h2>Xem lại một trận Final</h2>
+<p><b>Điểm tích lũy</b> tính đến tick đang xem. TC1 đếm nhãn khác nhau cả trận, TC2 cộng số nhãn khác nhau của từng ngày, TC3 đếm tổng suất. So lần lượt từ TC1 đến TC3.</p>
+<p><b>Biểu đồ</b> luôn dùng kết quả cuối ngày. Bấm một cặp thanh để tới cuối ngày đó. Bấm ngày dưới bản đồ để xem từ đầu.</p>
+<p><b>Xe và quán</b> · Chọn đội ở bảng xe. Bấm xe để cô lập tuyến cả ngày, phần nét đứt là đoạn chưa đi. Ghim vuông số 5 là xe tiếp tế. Chấm vàng trên xe báo dưới 15 xăng. Mỗi quán mang số nhãn từ 0 đến 24. Chọn nhãn để tìm tất cả quán cùng nhãn. Chấm màu dưới quán cho biết đội đã nhận suất hôm nay.</p>
+<p><b>Đường</b> · Màu bận và tắc cố định trong ngày, từ tổng tải hai ngày trước. Rê chuột hoặc chạm ô để xem chi tiết. Dùng con lăn để phóng và kéo để dịch chuyển. Bấm phần trăm để đặt lại.</p>
+<p><b>Phát</b> · Space để phát hoặc dừng, ← → đi một tick, Home và End về đầu và cuối ngày. Tốc độ 1× là hai tick/giây. Vạch vàng đánh dấu lần nạp xăng của đội đang chọn. Bấm sự kiện để tới đúng tick.</p>
+<p>MA và Horizon · 20 luồng mỗi bên · 60 giây/ngày · Xe tiếp tế số 5. Trận đấu hiển thị lệnh đã gửi. Trong Thuật toán, dùng ← → để xem từng bước. Mục có dấu minh họa dùng ví dụ riêng. Số liệu Chain và Race lấy từ log của ngày đang chọn.</p></dialog>
+<script>const DATA=/*DATA*/;
+/*APP*/
+/*LAB*/</script>
+</body></html>
