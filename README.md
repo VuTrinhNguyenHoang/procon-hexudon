@@ -1,12 +1,16 @@
 # ORBIT
 
-**ORBIT là solver cho HEXUDON do đội IUH Brainiac phát triển.**
+**A parallel heuristic solver for PROCON HEXUDON, developed by IUH Brainiac.**
+
+## 🎬 Video giới thiệu
 
 <!-- video-start -->
-[![ORBIT • IUH Brainiac — Bấm để mở video giới thiệu](docs/video/preview.gif)](docs/video/orbit-readme.mp4)
 
-**[▶ Video giới thiệu ORBIT (5 phút 45 giây)](docs/video/orbit-readme.mp4)**
+https://github.com/user-attachments/assets/97d71e19-9d84-4f3a-8db5-c5e364d5575e
+
 <!-- video-end -->
+
+[📥 Download Full HD Video](https://github.com/VuTrinhNguyenHoang/procon-hexudon/releases/download/v1.0.0/orbit.mp4)
 
 [Slide](docs/slides/ORBIT-D4.pdf) · [Báo cáo kỹ thuật](docs/pdf/ORBIT-D5.pdf) · [Visualizer](docs/visualize/README.md) · [Hướng dẫn benchmark](benchmark/README.md)
 
